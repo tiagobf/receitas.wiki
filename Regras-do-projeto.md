@@ -1,1 +1,1 @@
-As receitas deveram estar no formato .md, inserido uma receita por branch.
+As receitas deveram estar no formato .md e inserido uma receita por branch.
